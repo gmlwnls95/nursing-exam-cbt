@@ -1,0 +1,26 @@
+{
+  "name": "간호조무사 실전 모의고사",
+  "short_name": "간조 모의고사",
+  "description": "간호조무사 국가시험 실전 모의고사 12회차 · 오답 복습 · 암기장. 무료 웹앱.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F6FA",
+  "theme_color": "#0F4C81",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
